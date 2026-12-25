@@ -218,8 +218,8 @@ h3 { font-size: 14px; line-height: 1.6; }
     linear-gradient(90deg, rgba(46, 230, 214, .12) 2px, transparent 2px) 0 0 / 10px 10px,
     var(--bg-2);
   color: var(--cyan);
-  border: 3px dashed var(--cyan);
-  font-family: var(--px); font-size: 8px; line-height: 1.8; text-align: center; margin-bottom: 20px;
+  border: 3px solid var(--cyan);
+  font-family: var(--px); font-size: 14px; line-height: 1.8; text-align: center; margin-bottom: 20px;
 }
 .profile-card dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 14px 16px; font-size: 19px; align-items: center; }
 .profile-card dt { color: var(--muted); font-family: var(--px); font-size: 9px; }
